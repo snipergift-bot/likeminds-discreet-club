@@ -1,13 +1,131 @@
+media:
+  input: assets
+  output: /assets
+
 content:
-  - name: index
+  - name: home
+    label: Home page
     type: file
-    path: index.html
+    path: content/index.json
+    fields:
+      - name: hero_eyebrow
+        label: Small heading
+        type: string
+      - name: hero_title
+        label: Main heading
+        type: string
+      - name: hero_emphasis
+        label: Gold heading text
+        type: string
+      - name: hero_description
+        label: Welcome introduction
+        type: text
+      - name: membership_button
+        label: Membership button
+        type: string
+      - name: reservation_button
+        label: Reservation button
+        type: string
+      - name: hero_image
+        label: Main image
+        type: image
+      - name: intro_eyebrow
+        label: Welcome label
+        type: string
+      - name: intro_title
+        label: Welcome heading
+        type: string
+      - name: intro_body
+        label: Welcome paragraph
+        type: text
+      - name: announcement_eyebrow
+        label: Announcement label
+        type: string
+      - name: announcement_title
+        label: Announcement heading
+        type: string
+      - name: announcement_body
+        label: Announcement message
+        type: text
+      - name: page_image
+        label: Additional page image
+        type: image
+
   - name: membership
+    label: Membership page
     type: file
-    path: membership.html
+    path: content/membership.json
+    fields:
+      - name: eyebrow
+        label: Small heading
+        type: string
+      - name: title
+        label: Page title
+        type: string
+      - name: lead
+        label: Introduction
+        type: text
+      - name: panel_title
+        label: Information heading
+        type: string
+      - name: principles
+        label: Club principles
+        type: string
+        list: true
+      - name: closing_text
+        label: Closing paragraph
+        type: text
+      - name: page_image
+        label: Page image
+        type: image
+
   - name: reservation
+    label: Dungeon Reservation
     type: file
-    path: reservation.html
+    path: content/reservation.json
+    fields:
+      - name: eyebrow
+        label: Small heading
+        type: string
+      - name: title_first
+        label: First title part
+        type: string
+      - name: title_emphasis
+        label: Gold title text
+        type: string
+      - name: lead
+        label: Introduction
+        type: text
+      - name: panel_title
+        label: Information heading
+        type: string
+      - name: panel_body
+        label: Reservation information
+        type: text
+      - name: notice
+        label: Important notice
+        type: text
+      - name: page_image
+        label: Page image
+        type: image
+
   - name: store
+    label: Store page
     type: file
-    path: store.html
+    path: content/store.json
+    fields:
+      - name: eyebrow
+        label: Small heading
+        type: string
+      - name: title_first
+        label: First title part
+        type: string
+      - name: title_emphasis
+        label: Gold title text
+        type: string
+      - name: lead
+        label: Store message
+        type: text
+      - name: page_image
+        label: Page image
+        type: image
