@@ -1,0 +1,13 @@
+content:
+  - name: index
+    type: file
+    path: index.html
+  - name: membership
+    type: file
+    path: membership.html
+  - name: reservation
+    type: file
+    path: reservation.html
+  - name: store
+    type: file
+    path: store.html
